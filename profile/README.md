@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="../qsu.png" style="width: 500px"/>
+    <img src="../logo.png" style="width: 500px"/>
 </p>
 
 <h1 align="center">
